@@ -1,0 +1,502 @@
+{
+  "scenario_1_dns_failure": {
+    "boot_successful": false,
+    "total_services": 16,
+    "services_running": 15,
+    "services_failed": 1,
+    "services_skipped": 0,
+    "critical_failures": [
+      {
+        "service": "DNS_SERVER",
+        "critical": true,
+        "description": "DNS service"
+      }
+    ],
+    "critical_skipped": [],
+    "boot_log": [
+      {
+        "time": 0,
+        "service": "API_GATEWAY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 1,
+        "service": "DATABASE_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 2,
+        "service": "MAIL_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 3,
+        "service": "BACKUP_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 4,
+        "service": "MONITORING_AGENT",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 5,
+        "service": "LOAD_BALANCER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 6,
+        "service": "FIREWALL",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 7,
+        "service": "WEB_PROXY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 8,
+        "service": "VPN_GATEWAY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 9,
+        "service": "DHCP_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 10,
+        "service": "LOGGING_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 11,
+        "service": "NTP_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 12,
+        "service": "DNS_SERVER",
+        "status": "FAILED",
+        "reason": "Service boot failure",
+        "critical": true
+      },
+      {
+        "time": 13,
+        "service": "FILESYSTEM",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 14,
+        "service": "KERNEL",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 15,
+        "service": "HARDWARE_INIT",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      }
+    ],
+    "running_services": [
+      "API_GATEWAY",
+      "DATABASE_SERVICE",
+      "MAIL_SERVER",
+      "BACKUP_SERVICE",
+      "MONITORING_AGENT",
+      "LOAD_BALANCER",
+      "FIREWALL",
+      "WEB_PROXY",
+      "VPN_GATEWAY",
+      "DHCP_SERVER",
+      "LOGGING_SERVICE",
+      "NTP_SERVICE",
+      "FILESYSTEM",
+      "KERNEL",
+      "HARDWARE_INIT"
+    ],
+    "impact_assessment": {
+      "system_healthy": false,
+      "health_status": "DEGRADED",
+      "critical_services_running": 7,
+      "critical_services_down": 1,
+      "essential_services": [
+        "HARDWARE_INIT",
+        "KERNEL",
+        "FILESYSTEM",
+        "DHCP_SERVER",
+        "WEB_PROXY",
+        "FIREWALL",
+        "LOAD_BALANCER"
+      ],
+      "unavailable_services": [
+        "DNS_SERVER"
+      ],
+      "recovery_recommendation": "CRITICAL FAILURE: DNS_SERVER must be recovered. System is in DEGRADED state. Initiate manual recovery procedures."
+    },
+    "scenario_description": "DNS Server fails during boot",
+    "failed_services": [
+      "DNS_SERVER"
+    ]
+  },
+  "scenario_2_critical_cascade": {
+    "boot_successful": false,
+    "total_services": 16,
+    "services_running": 15,
+    "services_failed": 1,
+    "services_skipped": 0,
+    "critical_failures": [
+      {
+        "service": "KERNEL",
+        "critical": true,
+        "description": "OS kernel boot"
+      }
+    ],
+    "critical_skipped": [],
+    "boot_log": [
+      {
+        "time": 0,
+        "service": "API_GATEWAY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 1,
+        "service": "DATABASE_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 2,
+        "service": "MAIL_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 3,
+        "service": "BACKUP_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 4,
+        "service": "MONITORING_AGENT",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 5,
+        "service": "LOAD_BALANCER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 6,
+        "service": "FIREWALL",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 7,
+        "service": "WEB_PROXY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 8,
+        "service": "VPN_GATEWAY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 9,
+        "service": "DHCP_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 10,
+        "service": "LOGGING_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 11,
+        "service": "NTP_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 12,
+        "service": "DNS_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 13,
+        "service": "FILESYSTEM",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 14,
+        "service": "KERNEL",
+        "status": "FAILED",
+        "reason": "Service boot failure",
+        "critical": true
+      },
+      {
+        "time": 15,
+        "service": "HARDWARE_INIT",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      }
+    ],
+    "running_services": [
+      "API_GATEWAY",
+      "DATABASE_SERVICE",
+      "MAIL_SERVER",
+      "BACKUP_SERVICE",
+      "MONITORING_AGENT",
+      "LOAD_BALANCER",
+      "FIREWALL",
+      "WEB_PROXY",
+      "VPN_GATEWAY",
+      "DHCP_SERVER",
+      "LOGGING_SERVICE",
+      "NTP_SERVICE",
+      "DNS_SERVER",
+      "FILESYSTEM",
+      "HARDWARE_INIT"
+    ],
+    "impact_assessment": {
+      "system_healthy": false,
+      "health_status": "DEGRADED",
+      "critical_services_running": 7,
+      "critical_services_down": 1,
+      "essential_services": [
+        "HARDWARE_INIT",
+        "FILESYSTEM",
+        "DNS_SERVER",
+        "DHCP_SERVER",
+        "WEB_PROXY",
+        "FIREWALL",
+        "LOAD_BALANCER"
+      ],
+      "unavailable_services": [
+        "KERNEL"
+      ],
+      "recovery_recommendation": "CRITICAL FAILURE: KERNEL must be recovered. System is in DEGRADED state. Initiate manual recovery procedures."
+    },
+    "scenario_description": "Kernel fails - cascades to all services",
+    "failed_services": [
+      "KERNEL"
+    ]
+  },
+  "scenario_3_multiple_failures": {
+    "boot_successful": false,
+    "total_services": 16,
+    "services_running": 14,
+    "services_failed": 2,
+    "services_skipped": 0,
+    "critical_failures": [],
+    "critical_skipped": [],
+    "boot_log": [
+      {
+        "time": 0,
+        "service": "API_GATEWAY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 1,
+        "service": "DATABASE_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 2,
+        "service": "MAIL_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 3,
+        "service": "BACKUP_SERVICE",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 4,
+        "service": "MONITORING_AGENT",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 5,
+        "service": "LOAD_BALANCER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 6,
+        "service": "FIREWALL",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 7,
+        "service": "WEB_PROXY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 8,
+        "service": "VPN_GATEWAY",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": false
+      },
+      {
+        "time": 9,
+        "service": "DHCP_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 10,
+        "service": "LOGGING_SERVICE",
+        "status": "FAILED",
+        "reason": "Service boot failure",
+        "critical": false
+      },
+      {
+        "time": 11,
+        "service": "NTP_SERVICE",
+        "status": "FAILED",
+        "reason": "Service boot failure",
+        "critical": false
+      },
+      {
+        "time": 12,
+        "service": "DNS_SERVER",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 13,
+        "service": "FILESYSTEM",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 14,
+        "service": "KERNEL",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      },
+      {
+        "time": 15,
+        "service": "HARDWARE_INIT",
+        "status": "RUNNING",
+        "reason": "All dependencies met",
+        "critical": true
+      }
+    ],
+    "running_services": [
+      "API_GATEWAY",
+      "DATABASE_SERVICE",
+      "MAIL_SERVER",
+      "BACKUP_SERVICE",
+      "MONITORING_AGENT",
+      "LOAD_BALANCER",
+      "FIREWALL",
+      "WEB_PROXY",
+      "VPN_GATEWAY",
+      "DHCP_SERVER",
+      "DNS_SERVER",
+      "FILESYSTEM",
+      "KERNEL",
+      "HARDWARE_INIT"
+    ],
+    "impact_assessment": {
+      "system_healthy": true,
+      "health_status": "HEALTHY",
+      "critical_services_running": 8,
+      "critical_services_down": 0,
+      "essential_services": [
+        "HARDWARE_INIT",
+        "KERNEL",
+        "FILESYSTEM",
+        "DNS_SERVER",
+        "DHCP_SERVER",
+        "WEB_PROXY",
+        "FIREWALL",
+        "LOAD_BALANCER"
+      ],
+      "unavailable_services": [],
+      "recovery_recommendation": "Non-critical services failed. System operational with reduced features."
+    },
+    "scenario_description": "Multiple non-critical services fail",
+    "failed_services": [
+      "NTP_SERVICE",
+      "LOGGING_SERVICE"
+    ]
+  }
+}

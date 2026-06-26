@@ -1,0 +1,151 @@
+{
+  "services": [
+    {
+      "name": "HARDWARE_INIT",
+      "dependencies": [],
+      "critical": true,
+      "description": "Hardware initialization and drivers"
+    },
+    {
+      "name": "KERNEL",
+      "dependencies": ["HARDWARE_INIT"],
+      "critical": true,
+      "description": "OS kernel boot"
+    },
+    {
+      "name": "FILESYSTEM",
+      "dependencies": ["KERNEL"],
+      "critical": true,
+      "description": "Filesystem mount and check"
+    },
+    {
+      "name": "DNS_SERVER",
+      "dependencies": ["KERNEL", "FILESYSTEM"],
+      "critical": true,
+      "description": "DNS service"
+    },
+    {
+      "name": "NTP_SERVICE",
+      "dependencies": ["KERNEL"],
+      "critical": false,
+      "description": "Network Time Protocol"
+    },
+    {
+      "name": "LOGGING_SERVICE",
+      "dependencies": ["FILESYSTEM"],
+      "critical": false,
+      "description": "Centralized logging"
+    },
+    {
+      "name": "DHCP_SERVER",
+      "dependencies": ["KERNEL", "DNS_SERVER"],
+      "critical": true,
+      "description": "DHCP server for IP assignment"
+    },
+    {
+      "name": "VPN_GATEWAY",
+      "dependencies": ["KERNEL", "DHCP_SERVER"],
+      "critical": false,
+      "description": "VPN gateway service"
+    },
+    {
+      "name": "WEB_PROXY",
+      "dependencies": ["DNS_SERVER", "LOGGING_SERVICE"],
+      "critical": true,
+      "description": "Web proxy service"
+    },
+    {
+      "name": "FIREWALL",
+      "dependencies": ["WEB_PROXY", "VPN_GATEWAY"],
+      "critical": true,
+      "description": "Network firewall"
+    },
+    {
+      "name": "LOAD_BALANCER",
+      "dependencies": ["FIREWALL", "DHCP_SERVER"],
+      "critical": true,
+      "description": "Load balancer for traffic distribution"
+    },
+    {
+      "name": "MONITORING_AGENT",
+      "dependencies": ["LOGGING_SERVICE", "NTP_SERVICE"],
+      "critical": false,
+      "description": "Network monitoring and metrics"
+    },
+    {
+      "name": "BACKUP_SERVICE",
+      "dependencies": ["FILESYSTEM", "LOAD_BALANCER"],
+      "critical": false,
+      "description": "Backup and recovery service"
+    },
+    {
+      "name": "MAIL_SERVER",
+      "dependencies": ["DNS_SERVER", "LOGGING_SERVICE"],
+      "critical": false,
+      "description": "Email server"
+    },
+    {
+      "name": "DATABASE_SERVICE",
+      "dependencies": ["FILESYSTEM", "NTP_SERVICE"],
+      "critical": false,
+      "description": "Database server"
+    },
+    {
+      "name": "API_GATEWAY",
+      "dependencies": ["LOAD_BALANCER", "DATABASE_SERVICE"],
+      "critical": false,
+      "description": "REST API gateway"
+    }
+  ],
+  "bandwidth_jobs": [
+    {
+      "job_id": "BACKUP_FULL",
+      "description": "Full system backup",
+      "priority": 5,
+      "burst_time": 45,
+      "bandwidth_required": 100
+    },
+    {
+      "job_id": "OS_UPDATE",
+      "description": "OS security update",
+      "priority": 8,
+      "burst_time": 30,
+      "bandwidth_required": 80
+    },
+    {
+      "job_id": "VIDEO_STREAM",
+      "description": "Video streaming service",
+      "priority": 3,
+      "burst_time": 20,
+      "bandwidth_required": 50
+    },
+    {
+      "job_id": "LOG_UPLOAD",
+      "description": "Log aggregation upload",
+      "priority": 2,
+      "burst_time": 15,
+      "bandwidth_required": 30
+    },
+    {
+      "job_id": "SYNC_DATA",
+      "description": "Data synchronization",
+      "priority": 4,
+      "burst_time": 25,
+      "bandwidth_required": 40
+    },
+    {
+      "job_id": "PATCH_DEPLOY",
+      "description": "Patch deployment",
+      "priority": 9,
+      "burst_time": 35,
+      "bandwidth_required": 70
+    },
+    {
+      "job_id": "ANALYTICS",
+      "description": "Analytics data collection",
+      "priority": 1,
+      "burst_time": 50,
+      "bandwidth_required": 20
+    }
+  ]
+}

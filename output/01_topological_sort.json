@@ -1,0 +1,245 @@
+{
+  "success": true,
+  "error": null,
+  "boot_sequence": [
+    {
+      "order": 1,
+      "name": "API_GATEWAY",
+      "description": "REST API gateway",
+      "dependencies": [
+        "LOAD_BALANCER",
+        "DATABASE_SERVICE"
+      ],
+      "critical": false,
+      "dependent_services": []
+    },
+    {
+      "order": 2,
+      "name": "DATABASE_SERVICE",
+      "description": "Database server",
+      "dependencies": [
+        "FILESYSTEM",
+        "NTP_SERVICE"
+      ],
+      "critical": false,
+      "dependent_services": [
+        "API_GATEWAY"
+      ]
+    },
+    {
+      "order": 3,
+      "name": "MAIL_SERVER",
+      "description": "Email server",
+      "dependencies": [
+        "DNS_SERVER",
+        "LOGGING_SERVICE"
+      ],
+      "critical": false,
+      "dependent_services": []
+    },
+    {
+      "order": 4,
+      "name": "BACKUP_SERVICE",
+      "description": "Backup and recovery service",
+      "dependencies": [
+        "FILESYSTEM",
+        "LOAD_BALANCER"
+      ],
+      "critical": false,
+      "dependent_services": []
+    },
+    {
+      "order": 5,
+      "name": "MONITORING_AGENT",
+      "description": "Network monitoring and metrics",
+      "dependencies": [
+        "LOGGING_SERVICE",
+        "NTP_SERVICE"
+      ],
+      "critical": false,
+      "dependent_services": []
+    },
+    {
+      "order": 6,
+      "name": "LOAD_BALANCER",
+      "description": "Load balancer for traffic distribution",
+      "dependencies": [
+        "FIREWALL",
+        "DHCP_SERVER"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "BACKUP_SERVICE",
+        "API_GATEWAY"
+      ]
+    },
+    {
+      "order": 7,
+      "name": "FIREWALL",
+      "description": "Network firewall",
+      "dependencies": [
+        "WEB_PROXY",
+        "VPN_GATEWAY"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "LOAD_BALANCER"
+      ]
+    },
+    {
+      "order": 8,
+      "name": "WEB_PROXY",
+      "description": "Web proxy service",
+      "dependencies": [
+        "DNS_SERVER",
+        "LOGGING_SERVICE"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "FIREWALL"
+      ]
+    },
+    {
+      "order": 9,
+      "name": "VPN_GATEWAY",
+      "description": "VPN gateway service",
+      "dependencies": [
+        "KERNEL",
+        "DHCP_SERVER"
+      ],
+      "critical": false,
+      "dependent_services": [
+        "FIREWALL"
+      ]
+    },
+    {
+      "order": 10,
+      "name": "DHCP_SERVER",
+      "description": "DHCP server for IP assignment",
+      "dependencies": [
+        "KERNEL",
+        "DNS_SERVER"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "VPN_GATEWAY",
+        "LOAD_BALANCER"
+      ]
+    },
+    {
+      "order": 11,
+      "name": "LOGGING_SERVICE",
+      "description": "Centralized logging",
+      "dependencies": [
+        "FILESYSTEM"
+      ],
+      "critical": false,
+      "dependent_services": [
+        "WEB_PROXY",
+        "MONITORING_AGENT",
+        "MAIL_SERVER"
+      ]
+    },
+    {
+      "order": 12,
+      "name": "NTP_SERVICE",
+      "description": "Network Time Protocol",
+      "dependencies": [
+        "KERNEL"
+      ],
+      "critical": false,
+      "dependent_services": [
+        "MONITORING_AGENT",
+        "DATABASE_SERVICE"
+      ]
+    },
+    {
+      "order": 13,
+      "name": "DNS_SERVER",
+      "description": "DNS service",
+      "dependencies": [
+        "KERNEL",
+        "FILESYSTEM"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "DHCP_SERVER",
+        "WEB_PROXY",
+        "MAIL_SERVER"
+      ]
+    },
+    {
+      "order": 14,
+      "name": "FILESYSTEM",
+      "description": "Filesystem mount and check",
+      "dependencies": [
+        "KERNEL"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "DNS_SERVER",
+        "LOGGING_SERVICE",
+        "BACKUP_SERVICE",
+        "DATABASE_SERVICE"
+      ]
+    },
+    {
+      "order": 15,
+      "name": "KERNEL",
+      "description": "OS kernel boot",
+      "dependencies": [
+        "HARDWARE_INIT"
+      ],
+      "critical": true,
+      "dependent_services": [
+        "FILESYSTEM",
+        "DNS_SERVER",
+        "NTP_SERVICE",
+        "DHCP_SERVER",
+        "VPN_GATEWAY"
+      ]
+    },
+    {
+      "order": 16,
+      "name": "HARDWARE_INIT",
+      "description": "Hardware initialization and drivers",
+      "dependencies": [],
+      "critical": true,
+      "dependent_services": [
+        "KERNEL"
+      ]
+    }
+  ],
+  "total_services": 16,
+  "critical_services": [
+    "LOAD_BALANCER",
+    "FIREWALL",
+    "WEB_PROXY",
+    "DHCP_SERVER",
+    "DNS_SERVER",
+    "FILESYSTEM",
+    "KERNEL",
+    "HARDWARE_INIT"
+  ],
+  "dependency_levels": {
+    "HARDWARE_INIT": 0,
+    "KERNEL": 1,
+    "FILESYSTEM": 2,
+    "DNS_SERVER": 2,
+    "NTP_SERVICE": 2,
+    "LOGGING_SERVICE": 3,
+    "DHCP_SERVER": 3,
+    "VPN_GATEWAY": 4,
+    "WEB_PROXY": 3,
+    "FIREWALL": 4,
+    "LOAD_BALANCER": 5,
+    "MONITORING_AGENT": 4,
+    "BACKUP_SERVICE": 5,
+    "MAIL_SERVER": 3,
+    "DATABASE_SERVICE": 3,
+    "API_GATEWAY": 6
+  },
+  "critical_path": [
+    "API_GATEWAY"
+  ]
+}

@@ -1,0 +1,1326 @@
+{
+  "date": "2026-05-18",
+  "total_jobs": 7,
+  "hourly_schedule": {
+    "0": {
+      "time": "00:00 - 01:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "1": {
+      "time": "01:00 - 02:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "2": {
+      "time": "02:00 - 03:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "3": {
+      "time": "03:00 - 04:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "4": {
+      "time": "04:00 - 05:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "5": {
+      "time": "05:00 - 06:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "6": {
+      "time": "06:00 - 07:00",
+      "period": "MORNING",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Suspended to avoid conflicts"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Critical patches for users"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Patches available before peak"
+        }
+      ]
+    },
+    "7": {
+      "time": "07:00 - 08:00",
+      "period": "MORNING",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Suspended to avoid conflicts"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Critical patches for users"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Patches available before peak"
+        }
+      ]
+    },
+    "8": {
+      "time": "08:00 - 09:00",
+      "period": "MORNING",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Suspended to avoid conflicts"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Critical patches for users"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Patches available before peak"
+        }
+      ]
+    },
+    "9": {
+      "time": "09:00 - 10:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "10": {
+      "time": "10:00 - 11:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "11": {
+      "time": "11:00 - 12:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "12": {
+      "time": "12:00 - 13:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "13": {
+      "time": "13:00 - 14:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "14": {
+      "time": "14:00 - 15:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "15": {
+      "time": "15:00 - 16:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "16": {
+      "time": "16:00 - 17:00",
+      "period": "PEAK",
+      "job_execution_order": [
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 1,
+          "adjustment_reason": "Minimal impact priority"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 8,
+          "adjustment_reason": "High user demand"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Emergency only"
+        }
+      ]
+    },
+    "17": {
+      "time": "17:00 - 18:00",
+      "period": "EVENING",
+      "job_execution_order": [
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Gradual transition"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Preparing for night batch"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Transition to evening window"
+        }
+      ]
+    },
+    "18": {
+      "time": "18:00 - 19:00",
+      "period": "EVENING",
+      "job_execution_order": [
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Gradual transition"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Preparing for night batch"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Transition to evening window"
+        }
+      ]
+    },
+    "19": {
+      "time": "19:00 - 20:00",
+      "period": "EVENING",
+      "job_execution_order": [
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 3,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 5,
+          "adjustment_reason": "Gradual transition"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Preparing for night batch"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Transition to evening window"
+        }
+      ]
+    },
+    "20": {
+      "time": "20:00 - 21:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "21": {
+      "time": "21:00 - 22:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "22": {
+      "time": "22:00 - 23:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    },
+    "23": {
+      "time": "23:00 - 00:00",
+      "period": "NIGHT",
+      "job_execution_order": [
+        {
+          "job_id": "VIDEO_STREAM",
+          "description": "Video streaming service",
+          "original_priority": 3,
+          "adjusted_priority": 2,
+          "adjustment_reason": "Entertainment deprioritized"
+        },
+        {
+          "job_id": "PATCH_DEPLOY",
+          "description": "Patch deployment",
+          "original_priority": 9,
+          "adjusted_priority": 4,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "ANALYTICS",
+          "description": "Analytics data collection",
+          "original_priority": 1,
+          "adjusted_priority": 6,
+          "adjustment_reason": "Background collection at night"
+        },
+        {
+          "job_id": "SYNC_DATA",
+          "description": "Data synchronization",
+          "original_priority": 4,
+          "adjusted_priority": 7,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "LOG_UPLOAD",
+          "description": "Log aggregation upload",
+          "original_priority": 2,
+          "adjusted_priority": 8,
+          "adjustment_reason": "Standard scheduling"
+        },
+        {
+          "job_id": "OS_UPDATE",
+          "description": "OS security update",
+          "original_priority": 8,
+          "adjusted_priority": 9,
+          "adjustment_reason": "Update ideal when no users online"
+        },
+        {
+          "job_id": "BACKUP_FULL",
+          "description": "Full system backup",
+          "original_priority": 5,
+          "adjusted_priority": 10,
+          "adjustment_reason": "Backup optimal during low activity"
+        }
+      ]
+    }
+  }
+}

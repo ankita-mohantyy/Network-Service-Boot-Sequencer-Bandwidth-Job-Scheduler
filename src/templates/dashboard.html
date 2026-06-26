@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Service Boot Sequencer & Bandwidth Scheduler</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://d3js.org/d3.v6.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🚀 Network Service Boot Sequencer & Bandwidth Scheduler</h1>
+                <p class="subtitle">Interactive Dashboard for Topological Sort & Preemptive Scheduling</p>
+            </div>
+            <div class="header-stats">
+                <div class="stat">
+                    <span class="stat-label">Services</span>
+                    <span class="stat-value" id="stat-services">-</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Critical</span>
+                    <span class="stat-value" id="stat-critical">-</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Jobs</span>
+                    <span class="stat-value" id="stat-jobs">-</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="nav-tabs">
+            <button class="nav-tab active" data-tab="overview">📊 Overview</button>
+            <button class="nav-tab" data-tab="boot-sequence">🔄 Boot Sequence</button>
+            <button class="nav-tab" data-tab="scheduling">⏱️ Scheduling</button>
+            <button class="nav-tab" data-tab="time-of-day">🕐 Time-of-Day</button>
+            <button class="nav-tab" data-tab="failures">⚠️ Failures</button>
+            <button class="nav-tab" data-tab="config">⚙️ Config</button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- ============ OVERVIEW TAB ============ -->
+            <section id="overview-tab" class="tab-content active">
+                <div class="tab-header">
+                    <h2>System Overview</h2>
+                    <p>Quick view of all system components and their status</p>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Topological Sort Card -->
+                    <div class="card">
+                        <h3>🔍 Dependency Analysis</h3>
+                        <div id="topo-status" class="status-box">
+                            <p>Analyzing dependencies...</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="analyzeDependencies()">
+                            Analyze Dependencies
+                        </button>
+                    </div>
+
+                    <!-- Scheduling Card -->
+                    <div class="card">
+                        <h3>⏱️ Scheduling Status</h3>
+                        <div id="sched-status" class="status-box">
+                            <p>Ready to schedule jobs</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="runSchedulingComparison()">
+                            Run Scheduling
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dependency Graph -->
+                <div class="card">
+                    <h3>📈 Service Dependency Graph</h3>
+                    <div id="graph-container" class="graph-container"></div>
+                    <p class="help-text">Interactive graph showing service dependencies (drag to move, hover for info)</p>
+                </div>
+            </section>
+
+            <!-- ============ BOOT SEQUENCE TAB ============ -->
+            <section id="boot-sequence-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Boot Sequence Analysis</h2>
+                    <p>Service startup order based on topological sort</p>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>🔍 Cycle Detection</h3>
+                        <div id="cycle-status" class="status-box">
+                            <p>Checking for cycles...</p>
+                        </div>
+                        <button class="btn btn-primary" onclick="checkCycles()">
+                            Check Cycles
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <h3>📊 Statistics</h3>
+                        <div id="boot-stats" class="stats-table">
+                            <p>Loading...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boot Sequence Table -->
+                <div class="card">
+                    <h3>🚀 Boot Order (Topological Sort)</h3>
+                    <div id="boot-table-container" class="table-container">
+                        <table class="data-table" id="boot-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Service</th>
+                                    <th>Dependencies</th>
+                                    <th>Critical</th>
+                                    <th>Description</th>
+                                </tr>
+                            </thead>
+                            <tbody id="boot-table-body">
+                                <tr><td colspan="5">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ SCHEDULING TAB ============ -->
+            <section id="scheduling-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Preemptive Priority Scheduling</h2>
+                    <p>Compare scheduling with and without priority aging</p>
+                </div>
+
+                <div class="card">
+                    <h3>📊 Scheduling Comparison</h3>
+                    <div class="comparison-controls">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="enable-aging" checked>
+                            Enable Priority Aging
+                        </label>
+                    </div>
+                    <button class="btn btn-primary" onclick="runSchedulingComparison()">
+                        Run Comparison
+                    </button>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Without Aging -->
+                    <div class="card">
+                        <h3>❌ Without Aging (Starvation)</h3>
+                        <div id="sched-no-aging-stats" class="metrics-box">
+                            <p>Running...</p>
+                        </div>
+                    </div>
+
+                    <!-- With Aging -->
+                    <div class="card">
+                        <h3>✅ With Aging (Prevented)</h3>
+                        <div id="sched-with-aging-stats" class="metrics-box">
+                            <p>Running...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts -->
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>📈 Wait Time Comparison</h3>
+                        <canvas id="waitTimeChart"></canvas>
+                    </div>
+                    <div class="card">
+                        <h3>⏱️ Turnaround Time Comparison</h3>
+                        <canvas id="turnaroundChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Context Switches -->
+                <div class="card">
+                    <h3>🔄 Context Switch Log (Sample)</h3>
+                    <div id="context-switches-container" class="table-container">
+                        <table class="data-table" id="context-table">
+                            <thead>
+                                <tr>
+                                    <th>Time</th>
+                                    <th>From Job</th>
+                                    <th>To Job</th>
+                                    <th>Reason</th>
+                                </tr>
+                            </thead>
+                            <tbody id="context-table-body">
+                                <tr><td colspan="4">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Job Details -->
+                <div class="card">
+                    <h3>💼 Job Scheduling Details</h3>
+                    <div id="job-details-container" class="table-container">
+                        <table class="data-table" id="job-details-table">
+                            <thead>
+                                <tr>
+                                    <th>Job ID</th>
+                                    <th>Priority</th>
+                                    <th>Burst Time</th>
+                                    <th>Wait Time</th>
+                                    <th>Turnaround</th>
+                                    <th>Preemptions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="job-details-body">
+                                <tr><td colspan="6">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ TIME-OF-DAY TAB ============ -->
+            <section id="time-of-day-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Time-of-Day Scheduling</h2>
+                    <p>Dynamic priority adjustment based on time period</p>
+                </div>
+
+                <div class="card">
+                    <h3>🕐 Select Hour</h3>
+                    <div class="time-controls">
+                        <input type="range" id="hour-slider" min="0" max="23" value="12" 
+                               onchange="updateHourSchedule(this.value)">
+                        <span id="hour-display">12:00 - 13:00</span>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Time Period Info -->
+                    <div class="card">
+                        <h3>⏰ Current Period</h3>
+                        <div id="period-info" class="period-box">
+                            <p>Select an hour...</p>
+                        </div>
+                    </div>
+
+                    <!-- 24-Hour Overview -->
+                    <div class="card">
+                        <h3>📅 24-Hour Overview</h3>
+                        <canvas id="hourChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Hour Schedule -->
+                <div class="card">
+                    <h3>📊 Jobs at Selected Hour</h3>
+                    <div id="hour-jobs-container" class="table-container">
+                        <table class="data-table" id="hour-jobs-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Job ID</th>
+                                    <th>Original Priority</th>
+                                    <th>Adjusted Priority</th>
+                                    <th>Reason</th>
+                                </tr>
+                            </thead>
+                            <tbody id="hour-jobs-body">
+                                <tr><td colspan="5">Loading...</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ FAILURES TAB ============ -->
+            <section id="failures-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Critical Service Failure Scenarios</h2>
+                    <p>Simulate and analyze cascading failures</p>
+                </div>
+
+                <div class="card">
+                    <h3>⚠️ Predefined Scenarios</h3>
+                    <button class="btn btn-danger" onclick="runFailureScenarios()">
+                        Simulate All Scenarios
+                    </button>
+                </div>
+
+                <!-- Scenario Cards -->
+                <div id="failure-scenarios-container" class="scenarios-grid">
+                    <div class="card scenario-card">
+                        <h4>Scenario 1: DNS Failure</h4>
+                        <p class="description">DNS Server fails during boot</p>
+                        <div id="scenario-1-result" class="scenario-result">
+                            <p>Click button above to simulate</p>
+                        </div>
+                    </div>
+
+                    <div class="card scenario-card">
+                        <h4>Scenario 2: Kernel Failure</h4>
+                        <p class="description">Kernel fails (cascades to all)</p>
+                        <div id="scenario-2-result" class="scenario-result">
+                            <p>Click button above to simulate</p>
+                        </div>
+                    </div>
+
+                    <div class="card scenario-card">
+                        <h4>Scenario 3: Multiple Failures</h4>
+                        <p class="description">Multiple non-critical services fail</p>
+                        <div id="scenario-3-result" class="scenario-result">
+                            <p>Click button above to simulate</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Failure -->
+                <div class="card">
+                    <h3>🔧 Custom Failure Simulation</h3>
+                    <div class="custom-failure-container">
+                        <label>Select services to fail:</label>
+                        <div id="service-checkboxes" class="checkbox-group">
+                            <p>Loading services...</p>
+                        </div>
+                        <button class="btn btn-danger" onclick="simulateCustomFailure()">
+                            Simulate Custom Failure
+                        </button>
+                    </div>
+                    <div id="custom-failure-result" class="result-box" style="margin-top: 20px;">
+                        <p>Results will appear here</p>
+                    </div>
+                </div>
+
+                <!-- Boot Sequence with Failures -->
+                <div class="card">
+                    <h3>📋 Boot Log</h3>
+                    <div id="boot-log-container" class="table-container">
+                        <table class="data-table" id="boot-log-table">
+                            <thead>
+                                <tr>
+                                    <th>Step</th>
+                                    <th>Service</th>
+                                    <th>Status</th>
+                                    <th>Critical</th>
+                                    <th>Reason</th>
+                                </tr>
+                            </thead>
+                            <tbody id="boot-log-body">
+                                <tr><td colspan="5">Simulate a scenario to see boot log</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ CONFIG TAB ============ -->
+            <section id="config-tab" class="tab-content">
+                <div class="tab-header">
+                    <h2>Configuration</h2>
+                    <p>View and modify system configuration</p>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>📁 Export Reports</h3>
+                        <button class="btn btn-secondary" onclick="exportReport('topological-sort')">
+                            Export Boot Sequence
+                        </button>
+                        <button class="btn btn-secondary" onclick="exportReport('scheduling')">
+                            Export Scheduling
+                        </button>
+                        <button class="btn btn-secondary" onclick="exportReport('time-of-day')">
+                            Export Time-of-Day
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <h3>🔧 System Info</h3>
+                        <div id="system-info" class="info-box">
+                            <p>Loading system information...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Configuration Editor -->
+                <div class="card">
+                    <h3>📝 View Configuration (JSON)</h3>
+                    <div class="config-editor">
+                        <button class="btn btn-secondary" onclick="loadConfig()">
+                            Load Configuration
+                        </button>
+                        <button class="btn btn-primary" onclick="saveConfig()" style="margin-left: 10px;">
+                            Save Configuration
+                        </button>
+                    </div>
+                    <textarea id="config-editor" class="config-textarea" placeholder="Configuration will load here..."></textarea>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Network Service Boot Sequencer & Bandwidth Scheduler | Interactive Dashboard</p>
+            <p class="timestamp" id="footer-time"></p>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='dashboard.js') }}"></script>
+</body>
+</html>

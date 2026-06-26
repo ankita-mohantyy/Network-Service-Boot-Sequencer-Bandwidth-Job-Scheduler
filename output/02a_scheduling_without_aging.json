@@ -1,0 +1,3119 @@
+{
+  "success": true,
+  "total_time": 190,
+  "scheduling_type": "Preemptive Priority",
+  "metrics": {
+    "average_wait_time": 111.0,
+    "average_turnaround_time": 112.0,
+    "total_preemptions": 183,
+    "cpu_utilization": "115.8%"
+  },
+  "job_details": [
+    {
+      "job_id": "LOG_UPLOAD",
+      "description": "Log aggregation upload",
+      "priority": 2,
+      "burst_time": 15,
+      "start_time": 29,
+      "completion_time": 30,
+      "wait_time": 26,
+      "turnaround_time": 27,
+      "preemptions": 14,
+      "bandwidth_required": 30
+    },
+    {
+      "job_id": "VIDEO_STREAM",
+      "description": "Video streaming service",
+      "priority": 3,
+      "burst_time": 20,
+      "start_time": 69,
+      "completion_time": 70,
+      "wait_time": 67,
+      "turnaround_time": 68,
+      "preemptions": 19,
+      "bandwidth_required": 50
+    },
+    {
+      "job_id": "ANALYTICS",
+      "description": "Analytics data collection",
+      "priority": 1,
+      "burst_time": 50,
+      "start_time": 98,
+      "completion_time": 99,
+      "wait_time": 92,
+      "turnaround_time": 93,
+      "preemptions": 49,
+      "bandwidth_required": 20
+    },
+    {
+      "job_id": "SYNC_DATA",
+      "description": "Data synchronization",
+      "priority": 4,
+      "burst_time": 25,
+      "start_time": 119,
+      "completion_time": 120,
+      "wait_time": 115,
+      "turnaround_time": 116,
+      "preemptions": 24,
+      "bandwidth_required": 40
+    },
+    {
+      "job_id": "OS_UPDATE",
+      "description": "OS security update",
+      "priority": 8,
+      "burst_time": 30,
+      "start_time": 179,
+      "completion_time": 180,
+      "wait_time": 178,
+      "turnaround_time": 179,
+      "preemptions": 29,
+      "bandwidth_required": 80
+    },
+    {
+      "job_id": "BACKUP_FULL",
+      "description": "Full system backup",
+      "priority": 5,
+      "burst_time": 45,
+      "start_time": 188,
+      "completion_time": 189,
+      "wait_time": 188,
+      "turnaround_time": 189,
+      "preemptions": 44,
+      "bandwidth_required": 100
+    }
+  ],
+  "context_switches": [
+    {
+      "time": 0,
+      "from_job": null,
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 1
+    },
+    {
+      "time": 1,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 1,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 2,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 2,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 3,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 3,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 4,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 4,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 5,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 5,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 6,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 6,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 7,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 7,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 8,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 8,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 9,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 9,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 10,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 10,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 11,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 11,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 12,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 12,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 13,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 13,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 14,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 14,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 15,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 15,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 16,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 16,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 17,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 17,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 18,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 18,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 19,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 19,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 20,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 20,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 21,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 21,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 22,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 22,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 23,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 23,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 24,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 24,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 25,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 25,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 26,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 26,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 27,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 27,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 28,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 28,
+      "from_job": "LOG_UPLOAD",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 2,
+      "to_priority": 1
+    },
+    {
+      "time": 29,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 29,
+      "from_job": "ANALYTICS",
+      "to_job": "LOG_UPLOAD",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 2
+    },
+    {
+      "time": 30,
+      "from_job": "LOG_UPLOAD",
+      "to_job": null,
+      "reason": "Completed",
+      "from_priority": 2,
+      "to_priority": null
+    },
+    {
+      "time": 30,
+      "from_job": null,
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 1
+    },
+    {
+      "time": 31,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 31,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 32,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 32,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 33,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 33,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 34,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 34,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 35,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 35,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 36,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 36,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 37,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 37,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 38,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 38,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 39,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 39,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 40,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 40,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 41,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 41,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 42,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 42,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 43,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 43,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 44,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 44,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 45,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 45,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 46,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 46,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 47,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 47,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 48,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 48,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 49,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 49,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 50,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 50,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 51,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 51,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 52,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 52,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 53,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 53,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 54,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 54,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 55,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 55,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 56,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 56,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 57,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 57,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 58,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 58,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 59,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 59,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 60,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 60,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 61,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 61,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 62,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 62,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 63,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 63,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 64,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 64,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 65,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 65,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 66,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 66,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 67,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 67,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 68,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 68,
+      "from_job": "VIDEO_STREAM",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 3,
+      "to_priority": 1
+    },
+    {
+      "time": 69,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 69,
+      "from_job": "ANALYTICS",
+      "to_job": "VIDEO_STREAM",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 3
+    },
+    {
+      "time": 70,
+      "from_job": "VIDEO_STREAM",
+      "to_job": null,
+      "reason": "Completed",
+      "from_priority": 3,
+      "to_priority": null
+    },
+    {
+      "time": 70,
+      "from_job": null,
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 1
+    },
+    {
+      "time": 71,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 71,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 72,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 72,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 73,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 73,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 74,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 74,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 75,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 75,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 76,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 76,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 77,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 77,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 78,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 78,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 79,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 79,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 80,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 80,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 81,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 81,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 82,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 82,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 83,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 83,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 84,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 84,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 85,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 85,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 86,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 86,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 87,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 87,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 88,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 88,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 89,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 89,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 90,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 90,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 91,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 91,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 92,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 92,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 93,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 93,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 94,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 94,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 95,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 95,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 96,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 96,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 97,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 97,
+      "from_job": "ANALYTICS",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 1,
+      "to_priority": 4
+    },
+    {
+      "time": 98,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 98,
+      "from_job": "SYNC_DATA",
+      "to_job": "ANALYTICS",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 1
+    },
+    {
+      "time": 99,
+      "from_job": "ANALYTICS",
+      "to_job": null,
+      "reason": "Completed",
+      "from_priority": 1,
+      "to_priority": null
+    },
+    {
+      "time": 99,
+      "from_job": null,
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 4
+    },
+    {
+      "time": 100,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 100,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 101,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 101,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 102,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 102,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 103,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 103,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 104,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 104,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 105,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 105,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 106,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 106,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 107,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 107,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 108,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 108,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 109,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 109,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 110,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 110,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 111,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 111,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 112,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 112,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 113,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 113,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 114,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 114,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 115,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 115,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 116,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 116,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 117,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 117,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 118,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 118,
+      "from_job": "SYNC_DATA",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 4,
+      "to_priority": 5
+    },
+    {
+      "time": 119,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 119,
+      "from_job": "BACKUP_FULL",
+      "to_job": "SYNC_DATA",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 4
+    },
+    {
+      "time": 120,
+      "from_job": "SYNC_DATA",
+      "to_job": null,
+      "reason": "Completed",
+      "from_priority": 4,
+      "to_priority": null
+    },
+    {
+      "time": 120,
+      "from_job": null,
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 5
+    },
+    {
+      "time": 121,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 121,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 122,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 122,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 123,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 123,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 124,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 124,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 125,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 125,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 126,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 126,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 127,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 127,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 128,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 128,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 129,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 129,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 130,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 130,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 131,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 131,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 132,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 132,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 133,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 133,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 134,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 134,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 135,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 135,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 136,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 136,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 137,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 137,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 138,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 138,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 139,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 139,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 140,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 140,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 141,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 141,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 142,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 142,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 143,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 143,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 144,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 144,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 145,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 145,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 146,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 146,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 147,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 147,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 148,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 148,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 149,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 149,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 150,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 150,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 151,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 151,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 152,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 152,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 153,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 153,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 154,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 154,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 155,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 155,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 156,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 156,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 157,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 157,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 158,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 158,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 159,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 159,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 160,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 160,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 161,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 161,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 162,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 162,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 163,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 163,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 164,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 164,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 165,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 165,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 166,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 166,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 167,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 167,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 168,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 168,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 169,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 169,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 170,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 170,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 171,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 171,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 172,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 172,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 173,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 173,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 174,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 174,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 175,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 175,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 176,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 176,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 177,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 177,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 178,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 178,
+      "from_job": "OS_UPDATE",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 8,
+      "to_priority": 5
+    },
+    {
+      "time": 179,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 179,
+      "from_job": "BACKUP_FULL",
+      "to_job": "OS_UPDATE",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 8
+    },
+    {
+      "time": 180,
+      "from_job": "OS_UPDATE",
+      "to_job": null,
+      "reason": "Completed",
+      "from_priority": 8,
+      "to_priority": null
+    },
+    {
+      "time": 180,
+      "from_job": null,
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 5
+    },
+    {
+      "time": 181,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 181,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 182,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 182,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 183,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 183,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 184,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 184,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 185,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 185,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 186,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 186,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 187,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Preemption - higher priority",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 187,
+      "from_job": "BACKUP_FULL",
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Start execution",
+      "from_priority": 5,
+      "to_priority": 9
+    },
+    {
+      "time": 188,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Preemption - higher priority",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 188,
+      "from_job": "PATCH_DEPLOY",
+      "to_job": "BACKUP_FULL",
+      "reason": "Start execution",
+      "from_priority": 9,
+      "to_priority": 5
+    },
+    {
+      "time": 189,
+      "from_job": "BACKUP_FULL",
+      "to_job": null,
+      "reason": "Completed",
+      "from_priority": 5,
+      "to_priority": null
+    },
+    {
+      "time": 189,
+      "from_job": null,
+      "to_job": "PATCH_DEPLOY",
+      "reason": "Start execution",
+      "from_priority": null,
+      "to_priority": 9
+    }
+  ]
+}
